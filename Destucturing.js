@@ -56,6 +56,8 @@ console.log(name1);
 console.log(age1);
 console.log(gender1);
 
+//using rest(); method.
+
 let hat={
     name:"Arun",
     age:21,
