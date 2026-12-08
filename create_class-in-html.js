@@ -9,5 +9,6 @@ console.log(a);
 // classList.remove - is a css method for create class attribute.
 
 a.classList.remove("color");
-console.log(a);
+console.log(a); 
+
 
