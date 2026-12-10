@@ -21,15 +21,31 @@
 
 // setTimeOut();
 
-window.setTimeout(()=>{//()=> - callback function.
-    console.log("HII");
+// window.setTimeout(()=>{//()=> - callback function.
+//     console.log("HII");
     
-},2000)
+// },2000)
 
-// SetInteraval();
- window.setInterval(()=>{
-    console.log("Hello");
+// // SetInteraval();
+//  window.setInterval(()=>{
+//     console.log("Hello");
     
- },2000)
+//  })
+
+
+// BOM -window proferties.
+
+window.document.getElementById("js").innerHTML="Hello World.";// innerHTML - used to editing the html elements contents.
+
+function goto(params) {
+    //window.location.href="https://www.bing.com/";
+    console.log(window.location.href);
+    
+}
+
+console.log(window.navigator.userAgent);
+
+
+
 
 
