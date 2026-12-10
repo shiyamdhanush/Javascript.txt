@@ -18,10 +18,30 @@
     <!-- <script src="html-modify.js"></script> -->
     <!-- <script src="html-styling.js"></script> -->
    <!--<script src="create_class-in-html.js"></script> -->
-   <h1 id="js" onclick="changeText()">JAVA SCRIPT</h1>
-   <button onclick="displayDate()">The time is?</button>
+<!-- 
+    <h1 id="js" onclick="changeText()">JAVA SCRIPT</h1>
+    <button onclick="displayDate()">The time is?</button>
     <p id="demo"></p>
-    <script src="onclick.js"></script>
+    <script src="onclick.js"></script>  -->
+
+    <h1 id="js" onclick="changeText()" onmouseover="mouseOver()" onmouseout="mouseOut()">JAVA SCRIPT</h1>
+    <button onclick="displayDate()">The time is?</button>
+    <p id="demo"></p>
+    <form>
+        <!-- oninput -->
+
+        <label>Enter the color:</label>
+        <input type="text" id="color" oninput="backgroundColor()"><br><br>
+
+        <!-- oninput_onchange -->
+
+        <label>Enter text:</label>
+        <input type="text" id="char" onchange="charCount()">
+        <p id="Count"></p>
+    </form>
+
+
+    <script src="oninput_onchange.js"></script>
 
 </body>
 </html>
